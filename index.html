@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Murgan Swami M | Java Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4e5a72c756.js" crossorigin="anonymous"></script>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#f4f6f9;
+  color:#333;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  background:white;
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  padding:12px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+  z-index:1000;
+}
+
+nav a{
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+  font-size:14px;
+}
+
+nav a:hover{
+  color:#0077b6;
+}
+
+/* HERO */
+.hero{
+  padding:140px 20px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+  color:white;
+}
+
+.hero img{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid white;
+  box-shadow:0 8px 25px rgba(0,0,0,0.4);
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:32px;
+}
+
+.typing{
+  margin-top:8px;
+  font-size:16px;
+  color:#dcdcdc;
+}
+
+.social-icons{
+  margin-top:15px;
+}
+
+.social-icons a{
+  color:white;
+  margin:0 8px;
+  font-size:20px;
+  transition:0.3s;
+}
+
+.social-icons a:hover{
+  color:#00b4d8;
+}
+
+.btn{
+  margin-top:15px;
+  padding:8px 20px;
+  border:none;
+  border-radius:20px;
+  background:white;
+  color:#0f2027;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* SECTION */
+section{
+  padding:60px 12%;
+}
+
+h2{
+  font-size:24px;
+  margin-bottom:15px;
+  color:#0077b6;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+  margin-bottom:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+/* CONTACT FORM */
+form input, form textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+form button{
+  padding:8px 20px;
+  background:#0077b6;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+footer{
+  text-align:center;
+  padding:15px;
+  background:#0f2027;
+  color:white;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<img src="profile.jpeg" alt="Profile Photo">
+<h1>Murgan Swami M</h1>
+<div class="typing" id="typing"></div>
+
+<div class="social-icons">
+<a href="https://github.com/murganswami" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+<a href="https://www.linkedin.com/in/murgan-swami-m-aa9791265/" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+</div>
+
+<a href="resume.pdf" download target="_blank">
+<button class="btn">Download Resume</button>
+</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+
+<div class="card">
+<p>
+    I am an aspiring <strong>Java Developer</strong> with strong knowledge in 
+    <strong>Core Java, JDBC, MySQL, Hibernate, and Spring Boot</strong>.
+  </p>
+
+  <p>
+    I have hands-on experience developing backend applications using 
+    object-oriented programming principles and layered architecture.
+  </p>
+
+  <p>
+    I am passionate about building scalable and efficient software solutions 
+    and continuously improving my technical skills by working on real-time projects.
+  </p>
+
+  <p>
+    I am currently seeking an entry-level opportunity where I can contribute 
+    to a professional development team and grow as a software engineer.
+  </p>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2>Education</h2>
+
+<div class="card">
+<strong>Bachelor of Engineering – Computer Science (2022 – 2025)</strong><br>
+Dhanalakshmi Srinivasan Engineering College – Perambalur<br>
+CGPA: 8.2
+</div>
+
+<div class="card">
+<strong>Diploma in Mechanical Engineering (2019 – 2022)</strong><br>
+[Ayyappa Polytechnic College ]<br>
+Percentage: [91%]
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="grid">
+<div class="card">Java</div>
+<div class="card">JDBC</div>
+<div class="card">Hibernate</div>
+<div class="card">Spring Boot</div>
+<div class="card">MySQL</div>
+<div class="card">HTML & CSS</div>
+</div>
+
+
+<h2 style="margin-top:30px;">Professional Skills</h2>
+<div class="grid">
+<div class="card">Problem Solving</div>
+<div class="card">Team Work</div>
+<div class="card">Leadership</div>
+<div class="card">Communication Skills</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="card">
+<strong>Library Management System</strong><br>
+Java, JDBC, MySQL
+</div>
+
+<div class="card">
+<strong>Online Food Ordering & Delivery Management System</strong><br>
+Java, JDBC, MySQL, Hibernate
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+<h2>Certifications</h2>
+
+<div class="card">
+<strong>AWS – Cloud Architecting</strong><br>
+AWS Academy<br>
+Completed Certification in Cloud Architecture fundamentals including AWS services and infrastructure.
+</div>
+
+<div class="card">
+<strong>Advanced Java Programming</strong><br>
+Anudip Foundation <br>
+Focused on Core Java, JDBC, Hibernate, SQL, Spring Boot and backend application development.
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+
+<div class="card">
+<p>Email: murganswami522@gmail.com</p>
+<p>Phone: +91 8949638415</p>
+<p>Location: Chennai, Tamil Nadu</p>
+</div>
+
+<div class="card">
+<form action="https://formsubmit.co/murganswami522@gmail.com" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+
+<input type="hidden" name="_captcha" value="false">
+
+<button type="submit">Send Message</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+© 2026 Murgan Swami M | Java Developer Portfolio
+</footer>
+
+<script>
+const texts = ["Aspiring Java Developer", "Backend Developer", "Spring Boot Learner"];
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+  if(count === texts.length){
+    count = 0;
+  }
+  currentText = texts[count];
+  letter = currentText.slice(0, ++index);
+
+  document.getElementById("typing").textContent = letter;
+
+  if(letter.length === currentText.length){
+    count++;
+    index = 0;
+  }
+  setTimeout(type, 120);
+})();
+</script>
+
+</body>
+</html>
